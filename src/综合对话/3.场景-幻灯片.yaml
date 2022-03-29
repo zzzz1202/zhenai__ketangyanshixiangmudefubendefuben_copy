@@ -1,0 +1,9 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 标题
+
+  内容:
+    - 图文:
+        图片: https://res.pandateacher.com/cfxy-19-2019626204216.png
+        文本: 这里将是ppt的教学，图文并茂，高效传递知识内容。

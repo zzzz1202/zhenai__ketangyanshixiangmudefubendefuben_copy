@@ -1,0 +1,15 @@
+$schema: Dialog
+
+对话:
+  标题: 对话标题
+
+  人物列表:
+    - 姓名: 亮亮
+      地址: https://static-legacy.dingtalk.com/media/lADPBE1XYL7ITsDNA-jNA-g_1000_1000.jpg
+
+  内容:
+
+    - 发言:
+        谁: 亮亮
+        说:
+        - 这里将是对话的教学，同样图文并茂，高效传递知识内容。

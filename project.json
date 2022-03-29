@@ -1,0 +1,16 @@
+{
+  "name": "课堂演示项目的副本的副本的副本",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/images/mdJkhNA8FkdW2xeyAFL1z.jpeg"
+}
